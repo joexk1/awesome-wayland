@@ -293,6 +293,7 @@ No Wayland-specific requirements, so you can use your xorg solution of choice to
 * [plasma-apply-wallpaperimage](https://invent.kde.org/plasma/plasma-workspace) - A terminal utility to change wallpaper on Plasma
 * [swaybg](https://github.com/swaywm/swaybg) - A wallpaper utility for Wayland compositors
 * [swww](https://github.com/Horus645/swww) - A Solution to your Wayland Wallpaper Woes
+* [wallrus](https://github.com/joexk1/wallrus) - Interactive Three.js 3D live wallpaper engine for wlroots/layer-shell Wayland compositors
 * [Wallutils](https://github.com/xyproto/wallutils) - A set of utilities to manage monitors, resolutions, wallpapers and timed wallpapers
 * [waypaper](https://github.com/anufrievroman/waypaper) - GUI frontend for swaybg/swww to switch wallpapers
 * [wpaperd](https://github.com/danyspin97/wpaperd) - Wallpaper daemon that shows random wallpapers from a directory and changes them after some time
